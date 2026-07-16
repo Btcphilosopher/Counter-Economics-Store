@@ -1,0 +1,6 @@
+{
+  "name": "Counter-Economics Store",
+  "description": "A responsive cyberpunk-inspired e-commerce storefront with a premium dark UI, thin glowing borders, monospace headings, soft neon glows, and Bitcoin/Monero dual pricing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
